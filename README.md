@@ -3,7 +3,11 @@
 A full-stack web application where users can create projects, assign tasks, and track progress with role-based access control (Admin/Member).
 
 ## Live Demo
-[Add your Railway URL here after deployment]
+- Frontend: [Add frontend URL here]
+- Backend API: [Add backend URL here]
+
+## GitHub Repository
+https://github.com/Saurav-kumar077/team-task-manager
 
 ## Features
 
@@ -12,6 +16,8 @@ A full-stack web application where users can create projects, assign tasks, and 
 - Project creation and team management
 - Task creation, assignment and status tracking
 - Dashboard with task stats (Total, Todo, In Progress, Done, Overdue)
+- REST API with proper validations
+- MongoDB database with proper relationships
 
 ## Tech Stack
 
@@ -20,6 +26,7 @@ A full-stack web application where users can create projects, assign tasks, and 
 - Tailwind CSS
 - Axios
 - React Router DOM
+- Vite
 
 **Backend:**
 - Node.js
@@ -98,33 +105,33 @@ team-task-manager/
 | Delete task | Yes | No |
 | View all projects | Yes | Own only |
 
-## Getting Started
+## Getting Started Locally
 
 ### Prerequisites
 - Node.js v18+
 - MongoDB
 
 ### Backend Setup
-
 cd backend
 npm install
 npm run dev
 
 ### Frontend Setup
-
 cd frontend
 npm install
 npm run dev
 
 ### Environment Variables
 Create a .env file in the backend folder:
-
 PORT=5000
 MONGO_URI=mongodb://localhost:27017/teamtaskmanager
 JWT_SECRET=mysecretkey123
 
 ## Deployment
-Deployed on Railway - [Add live URL here]
+- Backend deployed on Render
+- Frontend deployed on Render
+- Database on MongoDB Atlas
 
 ## Author
-[Your Name]
+Saurav Kumar
+GitHub: https://github.com/Saurav-kumar077
